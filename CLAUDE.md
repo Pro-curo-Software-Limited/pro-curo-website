@@ -41,7 +41,7 @@ Mark's machine has three GitHub accounts: `Walkerma75` (Taranis), `markwalker-pc
 
 - `git config --local user.email mark.walker@pro-curo.com` (already set)
 - The Windows Credential Manager entry for `github.com` must match `markwalker-pcs` when working here. If `gh auth status` reports a different active account, switch before touching the remote
-- The remote URL should be `https://github.com/markwalker-pcs/pro-curo-website.git` — no username in the URL, credentials come from Credential Manager
+- The remote URL should be `https://github.com/Pro-curo-Software-Limited/pro-curo-website.git` — no username in the URL, credentials come from Credential Manager
 
 ## Deploy
 
