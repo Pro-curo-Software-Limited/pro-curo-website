@@ -5,13 +5,28 @@
     <link>https://www.pro-curo.com/blog/</link>
     <description>Sample Matters, the Pro-curo fortnightly briefing, from Pro-curo Software Limited.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 23 Nov 2026 17:15:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:39:04 GMT</lastBuildDate>
     <atom:link href="https://www.pro-curo.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.pro-curo.com/img/logo-icon.jpg</url>
       <title>Sample Matters</title>
       <link>https://www.pro-curo.com/blog/</link>
     </image>
+    <item>
+      <title>Cell line mix-ups, freezer humidity and MHRA advice changes</title>
+      <link>https://www.pro-curo.com/blog/2026/cell-line-mix-ups-freezer-humidity-mhra-advice.html</link>
+      <guid isPermaLink="true">https://www.pro-curo.com/blog/2026/cell-line-mix-ups-freezer-humidity-mhra-advice.html</guid>
+      <pubDate>Sat, 19 Dec 2026 19:39:04 GMT</pubDate>
+      <description>A highly cited liver cancer paper fell partly because of a misidentified cervical cancer cell line, so cell line provenance and identity records are worth checking. A survey of more than 40 lab rooms found most ran above their desired humidity for much of the time, which makes a defined humidity range worth adding to monitoring where freezers are kept. The MHRA now requires final briefing documents and questions when scientific advice is requested, and its 2026/27 business plan commits to guidance on in-silico data to reduce or replace animal testing.</description>
+      <category>Briefing</category>
+      <category>storage</category>
+      <category>biobanking</category>
+      <category>hta</category>
+      <category>mhra</category>
+      <category>research-integrity</category>
+      <enclosure url="https://www.pro-curo.com/blog/2026/img/cell-line-mix-ups-freezer-humidity-mhra-advice.png" length="132542" type="image/png"/>
+      <media:content url="https://www.pro-curo.com/blog/2026/img/cell-line-mix-ups-freezer-humidity-mhra-advice.png" medium="image" type="image/png" width="1200" height="627"/>
+    </item>
     <item>
       <title>Gene therapy definitions, UKB-PRISM and ISO 20387 scope</title>
       <link>https://www.pro-curo.com/blog/2026/gene-therapy-definitions-ukb-prism-iso-20387-scope.html</link>

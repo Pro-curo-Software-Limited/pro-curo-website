@@ -1,0 +1,81 @@
+{
+  "issue": 4,
+  "format": "A",
+  "slug": "cell-line-mix-ups-freezer-humidity-mhra-advice",
+  "year": 2026,
+  "title": "Cell line mix-ups, freezer humidity and MHRA advice changes",
+  "metaDescription": "Cell line misidentification, lab room humidity, MHRA advice changes, UK-EU biocides alignment and new engineering biology guidance.",
+  "whyThisMatters": [
+    "A highly cited liver cancer paper fell partly because of a misidentified cervical cancer cell line, so cell line provenance and identity records are worth checking.",
+    "A survey of more than 40 lab rooms found most ran above their desired humidity for much of the time, which makes a defined humidity range worth adding to monitoring where freezers are kept.",
+    "The MHRA now requires final briefing documents and questions when scientific advice is requested, and its 2026/27 business plan commits to guidance on in-silico data to reduce or replace animal testing."
+  ],
+  "bodyHtml": "<p>This fortnight's items run from the bench to the regulator. A highly cited liver cancer paper has been undone in part by a misidentified cell line, and a survey suggests lab rooms often run above their desired humidity level. The MHRA has set out its plans for 2026/27 and changed how scientific advice is requested.</p><h2>Misidentified cell line sinks a liver cancer study</h2><p><a href=\"https://www.the-scientist.com/contaminated-cell-lines-and-duplicated-blots-sink-liver-cancer-study-75363\">The Scientist reports</a> that an investigation into a highly cited liver cancer paper found use of a misidentified cervical cancer cell line, image manipulation and paper mill red flags. Only the feed summary was available, so this item goes no further than those three findings.</p><p><strong>What it means for sample custodians:</strong> a study built on the wrong cells is a provenance failure before it is anything else, so it is worth checking that cell line records show where each line came from and when its identity was last confirmed.</p><h2>Lab rooms running above their humidity targets</h2><p>In an article on laboratory freezing, <a href=\"https://labnews.co.uk/how-humidity-undermines-essential-freezing-in-the-laboratory/\">Lab News reports</a> a survey by Aity Ritesh Raj, written for its sister site Laboratory Talk, which covered more than 40 lab rooms over one month and produced 350,000 readings. Most rooms were operating above the desired humidity level for much of the time; this is reported in trade press only.</p><p>Raj put the gap plainly: <em>“What was missing was someone deciding what normal should look like, and that is usually the cheapest fix a lab will ever make.”</em></p><p><strong>What it means for sample custodians:</strong> check whether monitoring in rooms that house freezers records humidity alongside temperature, and whether there is a documented acceptable range that readings are judged against.</p><h2>MHRA business plan for 2026/27</h2><p>The <a href=\"https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027\">MHRA published its Business Plan for 2026 to 2027</a> on 15 December 2026, setting out the first year of commitments under the 2030 Strategy published in mid-October. The <a href=\"https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027\">commitments</a> include modernising MedTech and AI regulation, better use of data to strengthen surveillance of medicines and devices, a new pathway for rare disease therapies, regulatory sandboxes, and guidance on new research methodologies and in-silico data to support reducing or replacing animal testing.</p><p><strong>What it means for sample custodians:</strong> groups whose collections support non-clinical research can watch for the guidance on new research methodologies and in-silico data, and those trialling new technologies in healthcare settings for how the sandbox commitment develops.</p><h2>Briefing documents now required up front for MHRA scientific advice</h2><p>The <a href=\"https://www.gov.uk/guidance/medicines-get-scientific-advice-from-mhra\">MHRA's scientific advice guidance</a>, updated on 17 December 2026, says organisations must provide their final briefing documents and questions at the point of request, a requirement that became mandatory from September 2026, with minor adjustments allowed up to 30 working days before the meeting. Requests submitted between 24 December 2026 and 4 January 2027 will be acknowledged on 5 January 2027, with a response expected within two weeks after that.</p><p><strong>What it means for sample custodians:</strong> research facilities and spin-outs planning, for example, first in human studies or pivotal trial designs can check that a final question list and briefing book are ready before submitting. The <a href=\"https://www.gov.uk/guidance/medicines-get-scientific-advice-from-mhra\">guidance also says</a> UK-based SMEs with approved SME status do not pay for scientific advice, and that company meeting notes are due within 5 working days of the meeting.</p><h2>GB to align with EU biocides rules from March 2028</h2><p><a href=\"https://labnews.co.uk/uk-eu-biocides-alignment-expected-to-reduce-regulatory-duplication/\">Lab News reports</a> that a UK-EU sanitary and phytosanitary agreement, reached on 20 November, will see Great Britain align with the EU Biocidal Products Regulation from March 2028. The Chemical Business Association welcomed the move, but its chief executive Tim Doggett said businesses would need clear guidance on the transition, particularly on existing product approvals, pending applications and future compliance requirements.</p><p><strong>What it means for sample custodians:</strong> labs that buy biocidal products for their facilities can watch for that transition guidance on existing approvals. So far this is reported in trade press, drawing on the CBA.</p><h2>Engineering biology cosmetics guidance, with the HTA among its authors</h2><p><a href=\"https://www.gov.uk/guidance/developing-cosmetics-using-engineering-biology-rules-and-regulations\">New guidance published on 18 December 2026</a> by bodies including the Office for Product Safety and Standards, the Health and Safety Executive and the Human Tissue Authority sets out UK rules for cosmetics made using engineering biology. It says there is no separate product-safety regime for these ingredients, restates that cells, tissues or products of human origin are prohibited in cosmetic products, and explains when the GMO contained use regulations apply.</p><p><strong>What it means for sample custodians:</strong> tissue banks approached about cosmetic uses of human material can note the prohibition, and that the <a href=\"https://www.gov.uk/guidance/developing-cosmetics-using-engineering-biology-rules-and-regulations\">guidance says</a> clinical uses of human tissue may be permissible under the Human Tissue (Quality and Safety for Human Application) Regulations 2007. Labs culturing genetically modified microorganisms for ingredient work can compare their procedures with the contained use obligations it lists, including a GMO risk assessment and notifying the HSE where required.</p>",
+  "alsoThisFortnight": [],
+  "sources": [
+    {
+      "title": "Contaminated Cell Lines and Duplicated Blots Sink Liver Cancer Study",
+      "publisher": "The Scientist",
+      "url": "https://www.the-scientist.com/contaminated-cell-lines-and-duplicated-blots-sink-liver-cancer-study-75363",
+      "type": "trade-press"
+    },
+    {
+      "title": "How humidity undermines essential freezing in the laboratory",
+      "publisher": "Lab News",
+      "url": "https://labnews.co.uk/how-humidity-undermines-essential-freezing-in-the-laboratory/",
+      "type": "trade-press"
+    },
+    {
+      "title": "MHRA published its Business Plan for 2026/2027",
+      "publisher": "MHRA",
+      "url": "https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
+      "type": "regulator"
+    },
+    {
+      "title": "Medicines: get scientific advice from the MHRA",
+      "publisher": "MHRA",
+      "url": "https://www.gov.uk/guidance/medicines-get-scientific-advice-from-mhra",
+      "type": "regulator"
+    },
+    {
+      "title": "UK-EU biocides alignment expected to reduce regulatory duplication",
+      "publisher": "Lab News",
+      "url": "https://labnews.co.uk/uk-eu-biocides-alignment-expected-to-reduce-regulatory-duplication/",
+      "type": "trade-press"
+    },
+    {
+      "title": "Developing cosmetics using engineering biology: rules and regulations",
+      "publisher": "Human Tissue Authority",
+      "url": "https://www.gov.uk/guidance/developing-cosmetics-using-engineering-biology-rules-and-regulations",
+      "type": "regulator"
+    }
+  ],
+  "tags": [
+    "storage",
+    "biobanking",
+    "hta",
+    "mhra",
+    "research-integrity"
+  ],
+  "faq": [],
+  "social": {
+    "linkedin": "A highly cited liver cancer paper has been undone in part by a misidentified cervical cancer cell line, alongside image manipulation and paper mill red flags. Sample provenance is a research integrity question, not only a housekeeping one.\n\nThree points from this fortnight's Sample Matters:\n\n1. Cell line records: check that each line's source and last identity confirmation are documented and easy to find.\n2. Lab room humidity: a survey of more than 40 lab rooms, with 350,000 readings over one month, found most ran above their desired humidity for much of the time. The suggested fix was simply deciding what normal should look like.\n3. MHRA scientific advice: final briefing documents and questions are now required at the point of request, and requests sent between 24 December 2026 and 4 January 2027 will be acknowledged on 5 January 2027.\n\nWe also cover the MHRA business plan for 2026/27, UK-EU biocides alignment from March 2028 and new engineering biology guidance with the HTA among its authors.\n\nDoes the monitoring in your freezer areas record humidity against a defined range, or only temperature?",
+    "linkedinWeekTwo": "A survey of more than 40 lab rooms over one month produced 350,000 readings, and most rooms ran above their desired humidity level for much of the time. The gap identified was that nobody had defined what normal should look like. One item for the checklist: do the rooms housing your freezers have a documented acceptable humidity range, and are readings compared against it?",
+    "facebook": "This fortnight's Sample Matters covers a liver cancer study undone by a misidentified cell line, a survey showing many lab rooms run above their desired humidity, changes to how the MHRA handles scientific advice requests, and new UK guidance on cosmetics made using engineering biology. Plain summaries, each with a link to the original source.",
+    "hashtags": [
+      "#SampleManagement",
+      "#LabManagement",
+      "#Biobanking",
+      "#ResearchIntegrity"
+    ],
+    "emailSubject": "Cell line mix-ups, freezer humidity and MHRA changes",
+    "emailPreheader": "A misidentified cell line, humid lab rooms and new MHRA requirements for scientific advice requests.",
+    "emailIntro": "This fortnight a highly cited liver cancer paper was undone in part by a misidentified cell line, and a survey of more than 40 lab rooms found most ran above their desired humidity. We also cover the MHRA's 2026/27 business plan, its new requirements for scientific advice requests and fresh guidance on engineering biology cosmetics."
+  },
+  "datePublished": "2026-12-19T19:39:04.603Z",
+  "dateModified": "2026-12-19T19:39:04.603Z",
+  "snapshot": "2026-12-19",
+  "quietFortnight": false,
+  "status": "proposed",
+  "imageBytes": 132542
+}
