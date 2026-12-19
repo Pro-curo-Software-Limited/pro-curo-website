@@ -180,7 +180,7 @@ Single user, no service principals, no group memberships, no other owners. **Do 
 
 | Field | Value |
 |---|---|
-| `.github/workflows/blog-fortnightly.yml` | Cron `0 6 * * 1` (Mondays 06:00 UTC) plus `workflow_dispatch` (`force`, `format`). Runs `tools/blog/run.js`, which exits in odd ISO weeks. Opens a pull request on branch `blog/<date>-<slug>`; never merges. Permissions: contents and pull requests write. Concurrency group `blog-editor` |
+| `.github/workflows/blog-fortnightly.yml` | Cron `17 5 * * 1` (Mondays 05:17 UTC) plus `workflow_dispatch` (`force`, `format`). Runs `tools/blog/run.js`, which exits in odd ISO weeks. Opens a pull request on branch `blog/<date>-<slug>`; never merges. Permissions: contents and pull requests write. Concurrency group `blog-editor` |
 | `.github/workflows/blog-published.yml` | `pull_request` closed on `main`; acts only when merged and the head branch starts with `blog/`. Emails the social pack (ACS) and commits the state change to `content/blog-state.json` on `main` |
 | Preview | The existing SWA workflow builds a preview for the editor's PR, provided the branch is pushed with `BLOG_GITHUB_TOKEN` (events from the default `GITHUB_TOKEN` do not trigger workflows) |
 | Guard | `tools/check-html-tails.sh` runs on the staged files before the editor commits; the SWA workflow runs it again before deploy |

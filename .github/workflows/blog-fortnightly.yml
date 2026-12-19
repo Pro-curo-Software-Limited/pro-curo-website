@@ -1,7 +1,8 @@
 name: Blog fortnightly editor
 
-# CW042. Runs every Monday at 06:00 UTC (06:00 UK in winter, 07:00 UK in summer:
-# GitHub cron is fixed to UTC and does not follow daylight saving). The editor
+# CW042. Runs every Monday at 05:17 UTC (05:17 UK in winter, 06:17 UK in summer:
+# GitHub cron is fixed to UTC and does not follow daylight saving; the minute is
+# off the hour because GitHub delays on-the-hour schedules at busy times). The editor
 # itself exits unless the ISO week number matches the parity in
 # tools/blog/config/site.json ("even"), which gives a fortnightly cadence.
 # Manual runs can force a run in an odd week and pick a format.
@@ -30,7 +31,7 @@ name: Blog fortnightly editor
 
 on:
   schedule:
-    - cron: '0 6 * * 1'
+    - cron: '17 5 * * 1'
   workflow_dispatch:
     inputs:
       force:
