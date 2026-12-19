@@ -76,6 +76,8 @@
   "dateModified": "2026-12-19T19:39:04.603Z",
   "snapshot": "2026-12-19",
   "quietFortnight": false,
-  "status": "proposed",
-  "imageBytes": 132542
+  "status": "published",
+  "imageBytes": 132542,
+  "publishedAt": "2026-12-19T20:21:25.181Z",
+  "pr": 28
 }
