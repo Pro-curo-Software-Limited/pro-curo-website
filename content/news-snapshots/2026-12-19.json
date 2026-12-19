@@ -1,0 +1,669 @@
+{
+  "date": "2026-12-19",
+  "collectedAt": "2026-12-19T19:39:04.603Z",
+  "windowDays": 14,
+  "since": "2026-12-05T19:39:04.603Z",
+  "via": "api",
+  "totalInFeed": 122,
+  "count": 71,
+  "sourceErrors": [
+    {
+      "source": "Biobanking.com",
+      "url": "https://www.biobanking.com/feed/",
+      "error": "HTTP 304 from https://www.biobanking.com/feed/"
+    },
+    {
+      "source": "BBMRI-ERIC",
+      "url": "https://www.bbmri-eric.eu/feed/",
+      "error": "Timeout fetching https://www.bbmri-eric.eu/feed/"
+    }
+  ],
+  "sourceWarnings": [
+    {
+      "source": "Department of Health and Social Care",
+      "url": "https://www.gov.uk/government/organisations/department-of-health-and-social-care.atom",
+      "warning": "Feed answered OK but yielded no items (after any keyword filter)."
+    }
+  ],
+  "items": [
+    {
+      "title": "Research: Shingles immunisation programme: evaluation reports",
+      "link": "https://www.gov.uk/government/publications/shingles-immunisation-programme-evaluation-reports",
+      "description": "Evaluation of the herpes zoster (shingles) vaccination programme in England: programme years 2023/24, 2024/25 and 2025/26.",
+      "isoDate": "2026-12-18T17:15:02.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Nipah virus: epidemiology, outbreaks and guidance",
+      "link": "https://www.gov.uk/guidance/nipah-virus-epidemiology-outbreaks-and-guidance",
+      "description": "The epidemiology, symptoms, diagnosis and management of Nipah virus infections.",
+      "isoDate": "2026-12-18T15:30:00.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Research: Lymphogranuloma venereum (LGV) infections: trends and epidemiology",
+      "link": "https://www.gov.uk/government/publications/lgv-infections-in-the-uk-trends-and-epidemiology",
+      "description": "Analysis of epidemiological reports of LGV infections in England (and the UK as a whole).",
+      "isoDate": "2026-12-18T14:00:00.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/2026/008/MHRA",
+      "link": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+      "description": "Ennogen IP Ltd is recalling two batches of Uniphyllin 200 mg tablets, batches 10029464 and 10029465, as a precaution following stability testing that identified faster than expected drug release.",
+      "isoDate": "2026-12-18T13:06:26.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Two batches of asthma medicine, Uniphyllin 200 mg recalled as a precaution",
+      "link": "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
+      "description": "Two batches of Uniphyllin 200 mg prolonged-release tablets, numbers 10029464 and 10029465, have been recalled as a precaution following stability testing that identified faster than expected drug release.",
+      "isoDate": "2026-12-18T12:45:33.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Developing cosmetics using engineering biology: rules and regulations",
+      "link": "https://www.gov.uk/guidance/developing-cosmetics-using-engineering-biology-rules-and-regulations",
+      "description": "Guidance on UK rules for cosmetics made using engineering biology, covering product safety, manufacturing, labelling, testing, environmental requirements and bringing products to market.",
+      "isoDate": "2026-12-18T10:38:14.000Z",
+      "source": "Human Tissue Authority",
+      "sourceId": "hta",
+      "category": "regulator"
+    },
+    {
+      "title": "Eat, drink and be wary: stay safe this festive season",
+      "link": "https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+      "description": "The Medicines and Healthcare products Regulatory Agency (MHRA) shares festive food and drink safety advice for people who take medicines or use medical devices.",
+      "isoDate": "2026-12-18T09:30:07.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Research: Health Protection Report volume 20 (2026)",
+      "link": "https://www.gov.uk/government/publications/health-protection-report-volume-20-2026",
+      "description": "A national public health bulletin from the UK Health Security Agency (UKHSA).",
+      "isoDate": "2026-12-17T17:45:02.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Research: Environmental monitoring following the Grenfell Tower fire",
+      "link": "https://www.gov.uk/government/publications/environmental-monitoring-following-the-grenfell-tower-fire",
+      "description": "Air quality reports for the survivors and residents of the area surrounding Grenfell Tower.",
+      "isoDate": "2026-12-17T17:00:01.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Research: Pneumococcal vaccine coverage estimates",
+      "link": "https://www.gov.uk/government/publications/pneumococcal-vaccine-coverage-estimates",
+      "description": "Annual reports from the national pneumococcal immunisation programme for adults aged 65 years and over, and for clinical risk groups.",
+      "isoDate": "2026-12-17T17:00:00.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Research: Mycoplasma pneumoniae surveillance: annual reports",
+      "link": "https://www.gov.uk/government/publications/mycoplasma-pneumoniae-surveillance-january-2019-to-march-2024",
+      "description": "Summaries of Mycoplasma pneumoniae infection reports from UKHSA and NHS laboratories in England and Wales.",
+      "isoDate": "2026-12-17T17:00:00.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Research: Outbreaks under monitoring in 2026",
+      "link": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
+      "description": "Latest information on global disease events under monitoring.",
+      "isoDate": "2026-12-17T15:30:06.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Guidance: Medical devices: list of UK approved bodies",
+      "link": "https://www.gov.uk/government/publications/medical-devices-uk-approved-bodies",
+      "description": "Details of the organisations that are currently approved to undertake conformity assessments on medical devices.",
+      "isoDate": "2026-12-17T15:15:24.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Latest weekly winter virus surveillance data",
+      "link": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+      "description": "Report monitoring respiratory viruses for the 2026 to 2027 season.",
+      "isoDate": "2026-12-17T14:37:31.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Class 4 Medicines Defect Notification: Thornton & Ross Ltd (trading as STADA), Bortezomib STADA 2.5 mg/ml Solution for Injection, EL(26)A/57",
+      "link": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57",
+      "description": "Thornton & Ross Ltd has notified the MHRA of a potential risk of visible fibres (particles) in Bortezomib solution for injection (1.4mL vial) batch 262068K. Due to a shortage of product on the market, this batch will remain available to aseptic unlicensed manufacturers only.",
+      "isoDate": "2026-12-17T14:00:06.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Research: GP out-of-hours syndromic surveillance: weekly bulletins for 2026",
+      "link": "https://www.gov.uk/government/publications/gp-out-of-hours-syndromic-surveillance-weekly-bulletins-for-2026",
+      "description": "The number of people contacting their GPs outside of surgery hours under the syndromic surveillance system.",
+      "isoDate": "2026-12-17T14:00:03.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Research: National ambulance syndromic surveillance: weekly bulletins 2026",
+      "link": "https://www.gov.uk/government/publications/national-ambulance-syndromic-surveillance-weekly-bulletins-2026",
+      "description": "The number of people calling ambulances each day, with results published every week under the syndromic surveillance system.",
+      "isoDate": "2026-12-17T14:00:03.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Research: GP in-hours: weekly bulletins for 2026",
+      "link": "https://www.gov.uk/government/publications/gp-in-hours-weekly-bulletins-for-2026",
+      "description": "Monitors the number of people who visit their GP during surgery hours under the syndromic surveillance system.",
+      "isoDate": "2026-12-17T14:00:03.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Research: Emergency department: weekly bulletins for 2026",
+      "link": "https://www.gov.uk/government/publications/emergency-department-weekly-bulletins-for-2026",
+      "description": "The number of people going to emergency departments each day, with results published every week under the syndromic surveillance system.",
+      "isoDate": "2026-12-17T14:00:03.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Research: Syndromic surveillance: weekly summaries for 2026",
+      "link": "https://www.gov.uk/government/publications/syndromic-surveillance-weekly-summaries-for-2026",
+      "description": "This weekly summary highlights changes in the number of people visiting GPs, going to emergency departments and calling NHS 111.",
+      "isoDate": "2026-12-17T14:00:02.000Z",
+      "source": "UK Health Security Agency",
+      "sourceId": "ukhsa",
+      "category": "regulator"
+    },
+    {
+      "title": "Decision: Orphan registered medicinal products",
+      "link": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
+      "description": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
+      "isoDate": "2026-12-17T12:15:13.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Medicines: get scientific advice from the MHRA",
+      "link": "https://www.gov.uk/guidance/medicines-get-scientific-advice-from-mhra",
+      "description": "A summary of the types of scientific advice available at the MHRA, the process for getting advice and the fees involved.",
+      "isoDate": "2026-12-17T12:12:21.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Transparency data: MHRA Performance Data",
+      "link": "https://www.gov.uk/government/publications/mhra-performance-data",
+      "description": "Performance data for MHRA key performance indicators (KPIs) and information on the expected timeline to complete a specific regulatory function.",
+      "isoDate": "2026-12-17T10:00:04.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "A Startup’s Claim That 500 Papers Contain Random Data Divides Scientists",
+      "link": "https://www.the-scientist.com/a-startup-s-claim-that-500-papers-contain-random-data-divides-scientists-75411",
+      "description": "After a research integrity startup posted an AI-screen analysis finding randomly generated numbers in published papers, researchers raise questions about the details behind the headline.",
+      "isoDate": "2026-12-17T05:00:00.000Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "A developmentally regulated long-range enhancer-promoter contact mediates human neural development",
+      "link": "https://elifesciences.org/articles/110525",
+      "description": "SOX2 is a core pluripotency factor in human embryonic stem cells (hESCs), but upon differentiation to the three germ layers, its expression is preserved selectively in neuroectoderm. The mechanisms regulating SOX2 transcription in distinct developmental stages remain…",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "Potential role of nuclear pore proteins in intercellular transport via plasmodesmata",
+      "link": "https://elifesciences.org/articles/108676",
+      "description": "Plasmodesmata (PD) mediate intercellular exchange of small molecules, RNAs, and proteins between plant cells with an apparent exclusion limit for passive non-specific transport and transport of specific cargo mediated by mediators. PD and nuclear pore complexes (NPCs) are…",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "Cross-species BAC transgenesis reveals long-range regulation drives variation in brain oxytocin receptor expression and social behaviors",
+      "link": "https://elifesciences.org/articles/109080",
+      "description": "Although oxytocin (OXT) exhibits a highly conserved neuroanatomical pattern among vertebrates, the distribution of OXT receptor (OXTR) in the brain varies considerably across species and is associated with species-typical social behavior. To investigate the genomic basis of the…",
+      "isoDate": "2026-12-17T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "How Long Do Passive Coolers Keep PCR Plates Cold?",
+      "link": "https://www.the-scientist.com/how-long-do-passive-coolers-keep-pcr-plates-cold-75415",
+      "description": "Tests on a liquid handler compare cooling duration and temperature uniformity across 96-well PCR plates.",
+      "isoDate": "2026-12-16T21:57:19.283Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products, EL(26)A/56",
+      "link": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
+      "description": "Xeal Pharmaceuticals has informed the MHRA of a manufacturing formulation error affecting the strength of its unlicensed ketamine oral solution.",
+      "isoDate": "2026-12-16T15:44:50.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Decision: Marketing authorisations granted in 2026",
+      "link": "https://www.gov.uk/government/publications/marketing-authorisations-granted-in-2026",
+      "description": "Marketing authorisations granted in 2026.",
+      "isoDate": "2026-12-16T13:49:56.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Decision: Parallel import licences granted in 2026",
+      "link": "https://www.gov.uk/government/publications/parallel-import-licences-granted-in-2026",
+      "description": "Parallel import licences granted in 2026.",
+      "isoDate": "2026-12-16T13:49:55.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55",
+      "link": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
+      "description": "Ascend Laboratories UK Ltd is recalling the Varenicline product as a precautionary measure due to low dissolution results that were identified during stability testing.",
+      "isoDate": "2026-12-16T10:00:06.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "The Evolution of Gene Therapy: From Lab Vectors to Lifesavers",
+      "link": "https://www.the-scientist.com/the-evolution-of-gene-therapy-from-lab-vectors-to-lifesavers-75406",
+      "description": "From early viral vector setbacks to prenatal clinical trials, trace how researchers turned gene therapy into a transformative medical reality.",
+      "isoDate": "2026-12-16T05:00:00.000Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "Krystal Tsosie Champions Indigenous Data Sovereignty in Genomics",
+      "link": "https://www.the-scientist.com/krystal-tsosie-champions-indigenous-data-sovereignty-in-genomics-75405",
+      "description": "Din&eacute;/Navajo researcher Krystal Tsosie strives to make genomics and anthropology more ethical, improving outcomes for Native communities.",
+      "isoDate": "2026-12-16T05:00:00.000Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "A surviving beta cell subpopulation enriched in patients with T1D",
+      "link": "https://elifesciences.org/articles/112006",
+      "description": "Type 1 diabetes (T1D) is characterized by the autoimmune destruction of pancreatic beta cells. While most beta cells are lost, a subset of beta cells persists years and even decades after disease onset. Studying these surviving cells is challenging, and thus how they escape…",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks",
+      "link": "https://elifesciences.org/articles/111725",
+      "description": "Humans categorize objects at multiple levels of abstraction—animate versus inanimate, big versus small, and many other attributes. Despite its apparent challenge, the advent of deep neural networks (DNNs) has demonstrated that complex visual processing alone can support such…",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "The structure of Egalitarian in complex with the K10 TLS reveals a modular binding surface required for function",
+      "link": "https://elifesciences.org/articles/110988",
+      "description": "Asymmetric localization of mRNAs is a prevalent mechanism for spatial control of protein function and typically involves active transport by cytoskeletal motors. The mechanisms of recognition of localizing mRNAs by motor complexes are poorly understood. Egalitarian is an adaptor…",
+      "isoDate": "2026-12-16T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "Field Safety Notices: 07 to 11 December 2026",
+      "link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-07-to-11-december-2026",
+      "description": "List of Field Safety Notices from 07 to 11 December 2026.",
+      "isoDate": "2026-12-15T15:56:06.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease",
+      "link": "https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
+      "description": "Atybry is an inhaled medicine used to treat pulmonary hypertension associated with interstitial lung disease, helping patients improve their ability to exercise.",
+      "isoDate": "2026-12-15T15:50:48.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "MHRA published its Business Plan for 2026/2027",
+      "link": "https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
+      "description": "MHRA embraces new technology to support innovation and get treatments to patients faster.",
+      "isoDate": "2026-12-15T14:18:17.000Z",
+      "source": "MHRA",
+      "sourceId": "mhra",
+      "category": "regulator"
+    },
+    {
+      "title": "Gelsolin counteracts ER stress-driven inflammatory circuits in psoriasis-like dermatitis",
+      "link": "https://elifesciences.org/articles/109970",
+      "description": "Psoriasis is a chronic inflammatory skin disorder driven by amplified communication between immune cells and keratinocytes. Here, using a mouse model of psoriasis-like dermatitis, we show that imiquimod (IMQ) triggers organelle stress responses that directly contribute to this…",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules",
+      "link": "https://elifesciences.org/articles/111841",
+      "description": "The SARS-CoV-2 accessory protein Open Reading Frame 9b (Orf9b) is in a complex monomer–dimer equilibrium that influences its interactions with the host mitochondrial receptor Translocase of Outer Membrane 70 (Tom70). This interaction is critical for viral suppression of a type-1…",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "The livebearers platyfish and swordtails partially regenerate their hearts with persistent scarring",
+      "link": "https://elifesciences.org/articles/109441",
+      "description": "Heart regeneration varies among vertebrates, with zebrafish serving as a reference species for efficient cardiac restoration. How this capacity diversified across teleosts is an emerging question, particularly following the recent identification of non-regenerative cardiac…",
+      "isoDate": "2026-12-15T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "Cultivated Meat’s Second Act Starts in the Lab",
+      "link": "https://www.the-scientist.com/cultivated-meat-s-second-act-starts-in-the-lab-75368",
+      "description": "After the first lab-grown burger, a wave of startups stalled for years. Now, cell optimization, cheaper media, and better scaffolds could put cultivated meat on the menu.",
+      "isoDate": "2026-12-14T05:00:00.000Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "AI-Designed Biology Needs a Recall System",
+      "link": "https://www.the-scientist.com/ai-designed-biology-needs-a-recall-system-75388",
+      "description": "Advances in AI-assisted biological design call for coordinated mechanisms to identify, withdraw, and safely destroy materials when new safety concerns emerge.",
+      "isoDate": "2026-12-14T05:00:00.000Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch",
+      "link": "https://elifesciences.org/articles/108826",
+      "description": "Acoustic communication relies critically on the receiver’s ability to hear. In precocial birds, hearing can already be functional during embryonic stages in the egg, whereas in altricial species, limited data indicate a gradual postnatal development with poor sensitivity in…",
+      "isoDate": "2026-12-14T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "An itch receptor drives melanoma",
+      "link": "https://elifesciences.org/articles/112036",
+      "description": "Mas-related GPCR X4 (MRGPRX4) is a sensory neuron-restricted receptor for cholestatic itch. Here, we identify MRGPRX4 as an unexpected melanoma driver. MRGPRX4 is upregulated in melanoma and is confined to invasive, neural-crest-like, and pre-epithelial-mesenchymal transition…",
+      "isoDate": "2026-12-14T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "Best in show",
+      "link": "https://elifesciences.org/articles/113968",
+      "description": "At a dog show, judges score the skull shape, the tail set and the gloss of the coat. Whether the dog can breathe easily is not of particular relevance. The scientific publishing system is built on a similar model. We breed our papers for specific journals, pay a for-profit…",
+      "isoDate": "2026-12-14T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "Endangered songbird follows pattern found in human languages",
+      "link": "https://labnews.co.uk/endangered-songbird-follows-pattern-found-in-human-languages/",
+      "description": "The songs of the endangered Java sparrow follow a structural pattern also found across human languages, offering new clues to the evolution of communication, according to research involving Chester Zoo and the University of Manchester. The study, published in Animal Behaviour,…",
+      "isoDate": "2026-12-13T18:35:43.000Z",
+      "source": "Lab News",
+      "sourceId": "lab-news",
+      "category": "lab"
+    },
+    {
+      "title": "UK risks failing to turn research strength into business innovation, report warns",
+      "link": "https://labnews.co.uk/uk-risks-failing-to-turn-research-strength-into-business-innovation-report-warns/",
+      "description": "The UK’s ability to translate its research strengths into economic growth is being undermined by declining collaboration between universities and businesses, according to a new report from the National Centre for Universities and Business (NCUB). Its State of the Relationship…",
+      "isoDate": "2026-12-13T18:23:41.000Z",
+      "source": "Lab News",
+      "sourceId": "lab-news",
+      "category": "lab"
+    },
+    {
+      "title": "£15m project aims to restore UK carbon fibre development capability",
+      "link": "https://labnews.co.uk/15m-project-aims-to-restore-uk-carbon-fibre-development-capability/",
+      "description": "A £15m Government-backed project will seek to re-establish the UK’s ability to develop carbon fibre from raw materials through to pilot-scale production, addressing a strategic gap in advanced manufacturing. The three-year UK Carbon Fibre Capability Project will be delivered by…",
+      "isoDate": "2026-12-13T18:17:53.000Z",
+      "source": "Lab News",
+      "sourceId": "lab-news",
+      "category": "lab"
+    },
+    {
+      "title": "UK-EU biocides alignment expected to reduce regulatory duplication",
+      "link": "https://labnews.co.uk/uk-eu-biocides-alignment-expected-to-reduce-regulatory-duplication/",
+      "description": "A UK-EU agreement on sanitary and phytosanitary (SPS) rules is expected to reduce regulatory duplication for businesses involved in the biocides supply chain, with Great Britain set to align with the EU Biocidal Products Regulation (BPR) from March 2028. The agreement, reached…",
+      "isoDate": "2026-12-13T18:12:49.000Z",
+      "source": "Lab News",
+      "sourceId": "lab-news",
+      "category": "lab"
+    },
+    {
+      "title": "Elsevier Journal Retracts Over 130 Papers After Integrity Review",
+      "link": "https://www.the-scientist.com/elsevier-journal-retracts-over-130-papers-after-integrity-review-75387",
+      "description": "Biomedicine and Pharmacotherapy retracted 136 studies following an audit that revealed evidence of image manipulation, fake references, and authorship changes.",
+      "isoDate": "2026-12-13T05:00:00.000Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "How Tweaking Enzyme Loops Rewires Cell Signaling",
+      "link": "https://www.the-scientist.com/how-tweaking-enzyme-loops-rewires-cell-signaling-75386",
+      "description": "Editing an enzyme’s tiny protein loops altered its cellular roles, pointing to a new way to regulate enzyme function and help treat cancer and other diseases.",
+      "isoDate": "2026-12-12T05:00:00.000Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn’s disease",
+      "link": "https://elifesciences.org/articles/110437",
+      "description": "Macrophage (M-), granulocyte (G-), and granulocyte–macrophage (GM-) colony-stimulating factors (CSFs) regulate myeloid cell function, yet their relative roles during inflammation remain poorly defined. To uncover how CSFs shape spatial immune niches in Crohn’s disease, we…",
+      "isoDate": "2026-12-11T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "Will This Antibody Work for My Experiment? How to Read the Evidence for Your Application",
+      "link": "https://www.the-scientist.com/will-this-antibody-work-for-my-experiment-how-to-read-the-evidence-for-your-application-75374",
+      "description": "R&D Systems&trade;, by Bio-Techne&reg; scientists Hans Beernink and Chris Heger explain why binding is not enough, why evidence may not transfer across applications, and which controls to run.",
+      "isoDate": "2026-12-10T13:30:00.000Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "d-Serine suppresses one-carbon metabolism by competing with mitochondrial l-serine transport",
+      "link": "https://elifesciences.org/articles/108562",
+      "description": "l-Serine serves as a central metabolic node that integrates glycolytic flux, lipid metabolism, and one-carbon metabolism. In the mature mammalian central nervous system, l-serine is actively stereo-converted to d-serine, which functions as a neurotransmitter. However, the role…",
+      "isoDate": "2026-12-10T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "Insilico Medicine’s Self-Tested AI Drug Raises Concerns Among Experts",
+      "link": "https://www.the-scientist.com/insilico-medicine-s-self-tested-ai-drug-raises-concerns-among-experts-75379",
+      "description": "The biotech CEO tested the experimental non-opioid painkiller on himself, drawing sharp criticism from regulatory experts over ethics and patient safety.",
+      "isoDate": "2026-12-09T05:00:00.000Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord",
+      "link": "https://elifesciences.org/articles/110788",
+      "description": "The development of multicellular organisms requires proper interplays between cell-autonomous genetic programs controlled by combinations of transcription factors that regulate the differentiation of distinct cell populations and non-cell autonomous processes that coordinate the…",
+      "isoDate": "2026-12-09T00:00:00.000Z",
+      "source": "eLife Sciences",
+      "sourceId": "elife",
+      "category": "science"
+    },
+    {
+      "title": "Light the fire in your protein stability characterization with Unchained Labs and Ginkgo Bioworks",
+      "link": "https://www.the-scientist.com/light-the-fire-in-your-protein-stability-characterization-with-unchained-labs-and-ginkgo-bioworks-75373",
+      "description": "Explore how Ginkgo Bioworks integrates Aunty into its autonomous laboratory to automate protein stability characterization and support data generation for AI-driven antibody design.",
+      "isoDate": "2026-12-08T18:37:45.663Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "Then and Now: Philip Low Decrypts Communication and Consciousness",
+      "link": "https://www.the-scientist.com/then-and-now-philip-low-decrypts-communication-and-consciousness-75370",
+      "description": "The iBrain inventor has helped paralyzed people communicate, champions patient rights, and challenges views about consciousness in non-human animals.",
+      "isoDate": "2026-12-08T05:00:00.000Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "Catching CRISPR Cuts",
+      "link": "https://www.the-scientist.com/catching-crispr-cuts-75371",
+      "description": "Test your knowledge with this fun trivia challenge!",
+      "isoDate": "2026-12-08T00:54:12.006Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "AAV Avenues for Cell and Gene Therapy 2027",
+      "link": "https://www.the-scientist.com/aav-avenues-for-cell-and-gene-therapy-2027-75364",
+      "description": "Researchers will explore advances in AAV vector design, production, characterization, and quality control to improve yield, purity, and consistency in cell and gene therapy development.",
+      "isoDate": "2026-12-07T13:53:25.166Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "Omics and Sequencing 2027",
+      "link": "https://www.the-scientist.com/omics-and-sequencing-2027-75366",
+      "description": "Researchers will explore advances in genomics, sequencing, and multiomic technologies and how improvements in throughput, accuracy, and data analysis are deepening biological insight.",
+      "isoDate": "2026-12-07T13:53:25.166Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    },
+    {
+      "title": "Why labs love the RMC GC column",
+      "link": "https://labnews.co.uk/why-labs-love-the-rmc-gc-column/",
+      "description": "By maximising data quality, RMX GC columns generate more compliant results – even for the most challenging semivolatiles – so accurate results are reported, and samples keep moving through the lab. Restek’s RMX&#160;GC columns with&#160;TriMax&#160;deactivation&#160;technology…",
+      "isoDate": "2026-12-07T00:52:39.000Z",
+      "source": "Lab News",
+      "sourceId": "lab-news",
+      "category": "lab"
+    },
+    {
+      "title": "Backing our regional strengths can help power the UK’s innovation economy",
+      "link": "https://labnews.co.uk/backing-our-regional-strengths-can-help-power-the-uks-innovation-economy/",
+      "description": "Our innovation economy is one built on strengths in research, startup creation and venture capital. In the first half of 2026, the UK won 41 per cent of Europe’s deep tech and life sciences funding, with UK startups raising $17bn – up 102 per cent versus the same period last…",
+      "isoDate": "2026-12-06T17:26:18.000Z",
+      "source": "Lab News",
+      "sourceId": "lab-news",
+      "category": "lab"
+    },
+    {
+      "title": "Exercise increases vagus nerve activity in mouse study",
+      "link": "https://labnews.co.uk/exercise-increases-vagus-nerve-activity-in-mouse-study/",
+      "description": "Regular exercise may deliver some of its wider health benefits by changing the activity of the vagus nerve, with a new study in mice identifying a role for lactate in driving these effects. Researchers led by University College London (UCL) and Queen Mary University of London…",
+      "isoDate": "2026-12-06T17:06:53.000Z",
+      "source": "Lab News",
+      "sourceId": "lab-news",
+      "category": "lab"
+    },
+    {
+      "title": "AI modelling ‘could help biotechs prioritise first clinical indication’",
+      "link": "https://labnews.co.uk/ai-modelling-could-help-biotechs-prioritise-first-clinical-indication/",
+      "description": "Early-stage biotechnology companies could reduce the time and cost of clinical development by using patient data to identify the most promising first indication for a drug, according to clinical development analytics company Phesi. With early-stage funding tightening, the…",
+      "isoDate": "2026-12-06T17:00:15.000Z",
+      "source": "Lab News",
+      "sourceId": "lab-news",
+      "category": "lab"
+    },
+    {
+      "title": "Life sciences leaders less certain AI will cause net job losses, survey claims",
+      "link": "https://labnews.co.uk/life-sciences-leaders-less-certain-ai-will-cause-net-job-losses-survey-claims/",
+      "description": "Life sciences leaders are becoming less convinced that artificial intelligence will eliminate more jobs than it creates, according to a new international survey by Tata Consultancy Services (TCS). The latest TCS Enterprise AI Study found that 26% of life sciences respondents…",
+      "isoDate": "2026-12-06T16:51:22.000Z",
+      "source": "Lab News",
+      "sourceId": "lab-news",
+      "category": "lab"
+    },
+    {
+      "title": "How humidity undermines essential freezing in the laboratory",
+      "link": "https://labnews.co.uk/how-humidity-undermines-essential-freezing-in-the-laboratory/",
+      "description": "When it comes to freezers, laboratory scientists keep a close check on temperature and balance calibration but humidity too often gets overlooked or just poorly scrutinised. So says Aity Ritesh Raj, writing for our sister site Laboratory Talk (laboratorytalk.com). His survey of…",
+      "isoDate": "2026-12-06T08:38:00.000Z",
+      "source": "Lab News",
+      "sourceId": "lab-news",
+      "category": "lab"
+    },
+    {
+      "title": "Contaminated Cell Lines and Duplicated Blots Sink Liver Cancer Study",
+      "link": "https://www.the-scientist.com/contaminated-cell-lines-and-duplicated-blots-sink-liver-cancer-study-75363",
+      "description": "An investigation into a highly cited cancer paper reveals use of a misidentified cervical cancer cell line, image manipulation, and paper mill red flags.",
+      "isoDate": "2026-12-06T05:00:00.000Z",
+      "source": "The Scientist",
+      "sourceId": "the-scientist",
+      "category": "science"
+    }
+  ]
+}
