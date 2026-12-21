@@ -5,13 +5,28 @@
     <link>https://www.pro-curo.com/blog/</link>
     <description>Sample Matters, the Pro-curo fortnightly briefing, from Pro-curo Software Limited.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:39:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:58:37 GMT</lastBuildDate>
     <atom:link href="https://www.pro-curo.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://www.pro-curo.com/img/logo-icon.jpg</url>
       <title>Sample Matters</title>
       <link>https://www.pro-curo.com/blog/</link>
     </image>
+    <item>
+      <title>Device derogations, ketamine strength error and recalls</title>
+      <link>https://www.pro-curo.com/blog/2026/device-derogations-ketamine-strength-error-recalls.html</link>
+      <guid isPermaLink="true">https://www.pro-curo.com/blog/2026/device-derogations-ketamine-strength-error-recalls.html</guid>
+      <pubDate>Mon, 21 Dec 2026 12:58:37 GMT</pubDate>
+      <description>If a collection or processing device you rely on is held under an MHRA exceptional use authorisation, its expiry or extension date is a supply risk, and the MHRA updates the list weekly when anything changes. The ketamine error came from making a product with ketamine hydrochloride to a strength stated as ketamine, a mismatch worth checking for in any in-house solution recipe. Two notices this fortnight began with stability testing findings, one leading to a recall of every distributed batch and one to a batch kept in restricted use, which tests how well batch status is recorded.</description>
+      <category>Briefing</category>
+      <category>mhra</category>
+      <category>medical-devices</category>
+      <category>recalls</category>
+      <category>quality</category>
+      <category>traceability</category>
+      <enclosure url="https://www.pro-curo.com/blog/2026/img/device-derogations-ketamine-strength-error-recalls.png" length="133143" type="image/png"/>
+      <media:content url="https://www.pro-curo.com/blog/2026/img/device-derogations-ketamine-strength-error-recalls.png" medium="image" type="image/png" width="1200" height="627"/>
+    </item>
     <item>
       <title>Cell line mix-ups, freezer humidity and MHRA advice changes</title>
       <link>https://www.pro-curo.com/blog/2026/cell-line-mix-ups-freezer-humidity-mhra-advice.html</link>

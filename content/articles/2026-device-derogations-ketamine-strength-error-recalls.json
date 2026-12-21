@@ -1,0 +1,76 @@
+{
+  "issue": 5,
+  "format": "A",
+  "slug": "device-derogations-ketamine-strength-error-recalls",
+  "year": 2026,
+  "title": "Device derogations, ketamine strength error and recalls",
+  "metaDescription": "MHRA exceptional use device list changes, a ketamine oral solution strength error, a bortezomib particle notice and a varenicline recall, for labs.",
+  "whyThisMatters": [
+    "If a collection or processing device you rely on is held under an MHRA exceptional use authorisation, its expiry or extension date is a supply risk, and the MHRA updates the list weekly when anything changes.",
+    "The ketamine error came from making a product with ketamine hydrochloride to a strength stated as ketamine, a mismatch worth checking for in any in-house solution recipe.",
+    "Two notices this fortnight began with stability testing findings, one leading to a recall of every distributed batch and one to a batch kept in restricted use, which tests how well batch status is recorded."
+  ],
+  "bodyHtml": "<p>All four lead items this fortnight are MHRA notices about specific products rather than new guidance, and each carries a practical point for teams that hold and track material. Two of them began with stability testing results, and one is a strength error caused by the chemical form used in manufacture.</p><h2>Exceptional use authorisations for devices: December changes</h2><p>The MHRA publishes a <a href=\"https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations\">list of medical devices given exceptional use authorisations</a>, which can be sold to the NHS and within social care to keep supply going, and updates it weekly when anything changes. On 15 December 2026 it added DEU/011/2026/001 and extended DEU/009/2022/005, and on 21 December 2026 it extended DEU/011/2022/002 (an Integra Lifesciences NeuroBalloon entry, according to earlier updates on <a href=\"https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations\">the same page</a>) and removed DEU/003/2026/001 from the list of devices no longer covered.</p><p>The page sets out the bar for these authorisations: \"We only consider applications where there is a clear clinical need and there is no available supply of CE marked or already derogated alternatives.\" It also notes that <a href=\"https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations\">authorisations are issued to the manufacturer and normally do not allow for distributor sales</a>. The update log does not name the devices behind the two newest references; those details sit in the attached lists, which we have not reviewed here.</p><p><strong>What it means for sample custodians:</strong> if a collection or processing device you rely on appears on the open list, its expiry or extension date is a supply risk worth recording, as is the fact that supply normally runs direct from the manufacturer. The closed list also shows how entries end, for example when a device returns to conformity.</p><h2>Ketamine oral solution made to the wrong strength</h2><p>Xeal Pharmaceuticals told the MHRA that its unlicensed ketamine oral solution was made using the stated amount of ketamine hydrochloride, although the label states strength in terms of ketamine, so the product <a href=\"https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56\">contains less ketamine than the label indicates</a>. The 25 mg/5 mL product held the equivalent of 21.7 mg of ketamine per 5 mL and the 50 mg/5 mL product 43.4 mg per 5 mL, across approximately 250 units, most of which are expected to have been used already given the short shelf life.</p><p>The <a href=\"https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56\">Class 4 notice of 16 December 2026</a> reports no harm or lack of efficacy to date. Future batches will be reformulated so the ketamine content matches the labelled strength, which means more ketamine at the same labelled strength; the notice says this could increase the risk of adverse effects if an existing dose continues without review, and says doses should not be adjusted solely in response to the notice without clinical review.</p><p><strong>What it means for sample custodians:</strong> the root cause is a mismatch between the form of a compound used in preparation and the form the stated concentration refers to. Any lab that makes up solutions in house can check that recipes and labels say which form a concentration is expressed as, and note that a correction changes the content of material carrying the same label, so records need to separate the two.</p><h2>Bortezomib batch kept in use, under restrictions</h2><p>Thornton &amp; Ross Ltd (trading as STADA) notified the MHRA of a potential risk of visible fibres in <a href=\"https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57\">Bortezomib STADA 2.5 mg/ml Solution for Injection, batch 262068K</a>, found during routine stability testing; no reports of harm have been received. Because of a critical shortage, the batch is not being withdrawn outright: remaining stock goes only to aseptic compounding specials manufacturers holding Manufacturer of Specials licences, who will filter it and label it for subcutaneous use only, while other pharmacies are asked to quarantine and return their units.</p><p>The company's medical assessment considers the subcutaneous risk low, while a potentially significant risk with intravenous use cannot be excluded, according to the <a href=\"https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57\">Class 4 notice of 17 December 2026</a>. Products from other manufacturers are available where intravenous administration is needed.</p><p><strong>What it means for sample custodians:</strong> a batch here has a conditional status (usable by one type of holder, for one route) rather than a simple released or rejected flag. Teams that track materials at batch level can check whether their records can hold a restriction of that kind and show who may use what.</p><h2>Varenicline recall widened to all distributed batches</h2><p>Ascend Laboratories (UK) Limited is <a href=\"https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55\">recalling varenicline 0.5 mg and 1 mg film-coated tablets, including initiation packs</a>, after low dissolution results were identified during stability testing. The company chose to recall all currently distributed batches because they could also be affected, even though none of the batches on the market showed out-of-specification results when tested.</p><p>The <a href=\"https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55\">Class 3 recall</a>, issued on 16 December 2026 with action within five days, covers 10 batches across five presentations. A Health Hazard Evaluation concluded the dissolution failures are not expected to cause adverse health consequences, and no adverse events have been reported. Pharmacies and wholesalers are asked to stop supplying, quarantine and return stock; no action is required by patients.</p><p><strong>What it means for sample custodians:</strong> a failed result in one place prompted action across every related lot, on the basis that they could share the cause. Teams holding long-term collections can check how quickly they could list all material linked to a failed quality result, by lot, date or process.</p><h2>On our radar</h2><ul><li>Greiner Bio-One blood collection sets and holders, including VACUETTE products, held under <a href=\"https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations\">exceptional use authorisation DEU/011/2025/002</a> from 28 November 2025, moved to the closed list on 23 November 2026 because the device came into conformity.</li><li>The MHRA's <a href=\"https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season\">festive safety release</a> of 18 December 2026 notes that everyone can use the Yellow Card scheme to report suspected medical device problems and medicine side effects, a route open to lab staff who suspect a device fault.</li></ul>",
+  "alsoThisFortnight": [],
+  "sources": [
+    {
+      "title": "Decision: Medical devices given exceptional use authorisations",
+      "publisher": "MHRA",
+      "url": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
+      "type": "regulator"
+    },
+    {
+      "title": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products, EL(26)A/56",
+      "publisher": "MHRA",
+      "url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
+      "type": "regulator"
+    },
+    {
+      "title": "Class 4 Medicines Defect Notification: Thornton & Ross Ltd (trading as STADA), Bortezomib STADA 2.5 mg/ml Solution for Injection, EL(26)A/57",
+      "publisher": "MHRA",
+      "url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57",
+      "type": "regulator"
+    },
+    {
+      "title": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55",
+      "publisher": "MHRA",
+      "url": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
+      "type": "regulator"
+    },
+    {
+      "title": "Eat, drink and be wary: stay safe this festive season",
+      "publisher": "MHRA",
+      "url": "https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+      "type": "regulator"
+    }
+  ],
+  "tags": [
+    "mhra",
+    "medical-devices",
+    "recalls",
+    "quality",
+    "traceability"
+  ],
+  "faq": [],
+  "social": {
+    "linkedin": "Two MHRA notices this fortnight began with stability testing, and they ended in very different places.\n\nOne varenicline supplier recalled every distributed batch after low dissolution results in stability testing, even though none of the marketed batches tested out of specification.\n\nA bortezomib batch with a potential risk of visible fibres stayed in use because of a critical shortage, restricted to specials manufacturers who filter it and label it for subcutaneous use only.\n\nAnd an unlicensed ketamine oral solution was made with ketamine hydrochloride to a strength stated as ketamine, so it held less ketamine than its label said.\n\nIn this issue of Sample Matters we also cover December changes to the MHRA list of devices under exceptional use authorisations, and what each item means for teams that track material at batch level: conditional batch status, look-backs across related lots, and recipes that say which chemical form a concentration refers to.\n\nIf one quality result failed in your collection tomorrow, how quickly could you list every related lot?",
+    "linkedinWeekTwo": "The ketamine oral solution error in our latest briefing came down to one detail: the product was made with ketamine hydrochloride while the label stated strength as ketamine. The 50 mg/5 mL product held the equivalent of 43.4 mg of ketamine per 5 mL. A useful check for any in-house recipe: does it say which form the concentration refers to?",
+    "facebook": "Our latest Sample Matters briefing looks at four MHRA notices from the past fortnight: changes to the list of medical devices under exceptional use authorisations, an unlicensed ketamine oral solution made to the wrong strength, a bortezomib batch kept in restricted use during a shortage, and a precautionary varenicline recall. For each one, we explain what labs and biobanks that track material at batch level might check.",
+    "hashtags": [
+      "#SampleManagement",
+      "#LabManagement",
+      "#Biobanking",
+      "#MHRA",
+      "#QualityAssurance"
+    ],
+    "emailSubject": "Batch status, stability findings and device derogations",
+    "emailPreheader": "Four MHRA notices from the past fortnight and what each means for teams tracking material at batch level.",
+    "emailIntro": "This fortnight's Sample Matters covers four MHRA notices: December changes to the exceptional use list for medical devices, a ketamine oral solution made to the wrong strength, a bortezomib batch kept in restricted use and a precautionary varenicline recall. Two of them began with stability testing results, and all four raise practical questions about how batch status and related lots are recorded."
+  },
+  "datePublished": "2026-12-21T12:58:37.690Z",
+  "dateModified": "2026-12-21T12:58:37.690Z",
+  "snapshot": "2026-12-21",
+  "quietFortnight": false,
+  "status": "proposed",
+  "imageBytes": 133143
+}
