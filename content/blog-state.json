@@ -109,7 +109,9 @@
         "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
         "https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season"
       ],
-      "status": "proposed"
+      "status": "published",
+      "publishedAt": "2027-01-01T22:22:23.053Z",
+      "pr": 29
     }
   ]
 }
