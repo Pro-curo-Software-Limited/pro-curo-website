@@ -1,5 +1,5 @@
 {
-  "issue": 4,
+  "issue": 5,
   "lastFormat": "A",
   "issues": [
     {
@@ -93,6 +93,23 @@
       "status": "published",
       "publishedAt": "2026-12-19T20:21:25.181Z",
       "pr": 28
+    },
+    {
+      "issue": 5,
+      "format": "A",
+      "slug": "device-derogations-ketamine-strength-error-recalls",
+      "year": 2026,
+      "title": "Device derogations, ketamine strength error and recalls",
+      "date": "2026-12-21",
+      "snapshot": "2026-12-21",
+      "coveredLinks": [
+        "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
+        "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57",
+        "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
+        "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
+        "https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season"
+      ],
+      "status": "proposed"
     }
   ]
 }
