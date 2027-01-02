@@ -152,10 +152,10 @@ Single user, no service principals, no group memberships, no other owners. **Do 
 | GA4 measurement ID `G-8CS9W53CST` | Hardcoded in every HTML `<head>` | Public by design |
 | `ANTHROPIC_API_KEY` (CW042) | GitHub repo secret | Claude API key for the fortnightly blog editor (`tools/blog`). Rotate in the Anthropic Console, then update the secret. Never commit |
 | `ANTHROPIC_WORKSPACE_ID` (CW042) | GitHub repo secret or variable | Needed only when `ANTHROPIC_API_KEY` is an organisation-level key: the API refuses such a key unless each request carries the `anthropic-workspace-id` header. A workspace-scoped key makes this unnecessary |
-| `BLOG_GITHUB_TOKEN` (CW042) | GitHub repo secret | Fine-grained PAT scoped to this repo (contents, pull requests read/write) so the editor's branch push triggers the preview build and it can open the PR. Optional; without it the default token is used and no preview builds |
+| `BLOG_GITHUB_TOKEN` (CW042) | GitHub repo secret | Fine-grained PAT scoped to this repo (contents, pull requests read/write) so the editor's branch push triggers the preview build and it can open the PR. Optional; without it the default token is used and no preview builds. **Not set as of 2 January 2027.** If it is ever added it must belong to a GitHub App or a separate account, never to `markwalker-pcs`: an author cannot review their own pull request, and GitHub does not normally email people about their own activity (CW053) |
 | `ACS_EMAIL_CONNECTION_STRING` (CW042) | GitHub repo secret (set 2026-10-23) | Primary connection string of ACS resource `procuro-website-comms` in `rg-procuro-website`. Used only by `tools/blog/notify.js`. Rotate with `az communication regenerate-key` then update the secret. Never commit |
 | `BLOG_BANNED_NAMES`, `BLOG_NOTIFY_TO` (CW042) | GitHub repo secrets (set by Mark 2026-10-23) | Banned names must never be written into the repo (company identity rule) and recipient addresses are not committed. The workflows fall back to variables of the same name |
-| `BLOG_MAIL_FROM`, `BLOG_ALERT_TO` (CW042) | GitHub repo variables | Sender on the ACS-verified domain; Mark's alert address (optional, falls back to `BLOG_NOTIFY_TO`) |
+| `BLOG_MAIL_FROM`, `BLOG_ALERT_TO` (CW042) | GitHub repo variables | Sender on the ACS-verified domain; Mark's alert address. Required for approval emails and reminders, which never use `BLOG_NOTIFY_TO` (CW053). Skip and failure notices fall back to `BLOG_NOTIFY_TO` if it is empty |
 
 **`.gitignore` coverage (as of 2026-04-20):** OS files, editor files, `node_modules/`, `.env`, `.env.*`, `local.settings.json`, `bin/`, `obj/`, `.azurefunctions/`, `DEPLOYMENT.md`.
 
@@ -180,8 +180,9 @@ Single user, no service principals, no group memberships, no other owners. **Do 
 
 | Field | Value |
 |---|---|
-| `.github/workflows/blog-fortnightly.yml` | Cron `17 5 * * 1` (Mondays 05:17 UTC) plus `workflow_dispatch` (`force`, `format`). Runs `tools/blog/run.js`, which exits in odd ISO weeks. Opens a pull request on branch `blog/<date>-<slug>`; never merges. Permissions: contents and pull requests write. Concurrency group `blog-editor` |
+| `.github/workflows/blog-fortnightly.yml` | Cron `17 5 * * 1` (Mondays 05:17 UTC) plus `workflow_dispatch` (`force`, `format`). Runs `tools/blog/run.js`, which exits in odd ISO weeks. Opens a pull request on branch `blog/<date>-<slug>`, requests Mark's review, confirms the request was recorded, and emails him an approval request (CW053). The run fails if that email is not accepted; the pull request stays open. Never merges. Permissions: contents and pull requests write. Concurrency group `blog-editor` |
 | `.github/workflows/blog-published.yml` | `pull_request` closed on `main`; acts only when merged and the head branch starts with `blog/`. Emails the social pack (ACS) and commits the state change to `content/blog-state.json` on `main` |
+| `.github/workflows/blog-approval-reminder.yml` (CW053) | Cron `23 6 * * *` (daily 06:23 UTC) plus `workflow_dispatch`. Runs `tools/blog/remind.js`: emails `BLOG_ALERT_TO` when a labelled pull request from a `blog/` branch of this repository has been open for 2 full days, then every 2 days until it is merged or closed. The last reminder is recorded in one bot comment on the pull request. Permissions: contents read, pull requests write (for that comment). Never merges, closes or approves |
 | Preview | The existing SWA workflow builds a preview for the editor's PR, provided the branch is pushed with `BLOG_GITHUB_TOKEN` (events from the default `GITHUB_TOKEN` do not trigger workflows) |
 | Guard | `tools/check-html-tails.sh` runs on the staged files before the editor commits; the SWA workflow runs it again before deploy |
 

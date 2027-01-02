@@ -1,0 +1,53 @@
+name: Blog approval reminder
+
+# CW053. Once a day, emails Mark about any blog pull request that is still open:
+# first when it has been open for 2 full days, then every 2 days until it is
+# merged or closed. The dates are worked out in tools/blog/lib/reminder.js, and
+# the last reminder sent is recorded in one bot comment on the pull request.
+#
+# It only reads pull requests, writes that comment and sends the email. It must
+# never change the state of a pull request.
+
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: blog-approval-reminder
+  cancel-in-progress: false
+
+jobs:
+  remind:
+    name: Remind about articles waiting for approval
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: tools/blog/package-lock.json
+
+      - name: Install the editor
+        working-directory: tools/blog
+        run: npm ci --no-audit --no-fund
+
+      - name: Send any reminder that is due
+        working-directory: tools/blog
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ACS_EMAIL_CONNECTION_STRING: ${{ secrets.ACS_EMAIL_CONNECTION_STRING }}
+          BLOG_MAIL_FROM: ${{ vars.BLOG_MAIL_FROM }}
+          BLOG_ALERT_TO: ${{ vars.BLOG_ALERT_TO }}
+        run: node remind.js

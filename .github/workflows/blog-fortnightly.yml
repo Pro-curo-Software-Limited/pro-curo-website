@@ -20,12 +20,17 @@ name: Blog fortnightly editor
 #                                        it the default token is used, the PR is created
 #                                        only if "Allow GitHub Actions to create pull
 #                                        requests" is on, and no preview is built.
+#                                        It must belong to a GitHub App or a separate
+#                                        account, never to Mark: GitHub does not let an
+#                                        author review their own PR, and does not normally
+#                                        email people about their own activity (CW053).
 #   secrets.ACS_EMAIL_CONNECTION_STRING  Azure Communication Services email (optional)
 #   secrets.BLOG_BANNED_NAMES            comma separated names that must never appear
 #   secrets.BLOG_NOTIFY_TO               distribution list for the social pack
 #   vars.BLOG_MAIL_FROM                  sender address on the ACS-verified domain
-#   vars.BLOG_ALERT_TO                   Mark's address for skip and failure notices
-#                                        (optional; falls back to BLOG_NOTIFY_TO)
+#   vars.BLOG_ALERT_TO                   Mark's address. Required for the approval email.
+#                                        Skip and failure notices also use it, and fall
+#                                        back to BLOG_NOTIFY_TO if it is empty
 # BLOG_BANNED_NAMES and BLOG_NOTIFY_TO are read from secrets first and from
 # variables of the same name as a fallback, so either home works.
 
@@ -130,6 +135,7 @@ jobs:
           esac
 
       - name: Open the pull request
+        id: pr
         if: steps.editor.outputs.status == 'proposed'
         env:
           GH_TOKEN: ${{ secrets.BLOG_GITHUB_TOKEN || github.token }}
@@ -151,10 +157,46 @@ jobs:
           fi
           git commit -m "$TITLE" -m "Drafted by the fortnightly editor (tools/blog). Reviewed and approved by a human before merge."
           git push --set-upstream origin "$BRANCH"
-          gh pr create --base main --head "$BRANCH" --title "$TITLE" --body-file "$RUNNER_TEMP/pr-body.md" --label blog
-          # Review request is best effort: it fails if the token's owner is the PR author.
-          gh pr edit "$BRANCH" --add-reviewer markwalker-pcs || echo "Could not request review (token owner may be the author); Mark is notified by the PR itself."
-          echo "Opened pull request for branch $BRANCH" >> "$GITHUB_STEP_SUMMARY"
+          PR_URL=$(gh pr create --base main --head "$BRANCH" --title "$TITLE" --body-file "$RUNNER_TEMP/pr-body.md" --label blog)
+          PR_NUMBER="${PR_URL##*/}"
+          # Written before the review request, so later steps know the pull request exists.
+          echo "url=$PR_URL" >> "$GITHUB_OUTPUT"
+          echo "number=$PR_NUMBER" >> "$GITHUB_OUTPUT"
+          echo "Opened pull request $PR_URL" >> "$GITHUB_STEP_SUMMARY"
+
+          # Ask for Mark's review, then read the pull request back to confirm it.
+          REVIEWER=markwalker-pcs
+          REVIEW_REQUESTED=false
+          for ATTEMPT in 1 2; do
+            gh pr edit "$PR_NUMBER" --add-reviewer "$REVIEWER" || echo "::warning::Review request attempt $ATTEMPT failed."
+            LISTED=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/requested_reviewers" --jq '.users[].login') || LISTED=""
+            if grep -qx "$REVIEWER" <<< "$LISTED"; then REVIEW_REQUESTED=true; break; fi
+            sleep 5
+          done
+          if [ "$REVIEW_REQUESTED" = "false" ]; then
+            echo "::warning::$REVIEWER is not listed as a reviewer on $PR_URL. The approval email says so."
+          fi
+          echo "review_requested=$REVIEW_REQUESTED" >> "$GITHUB_OUTPUT"
+
+      # A failure here turns the run red on purpose: GitHub's failed-run email is
+      # then the fallback. The pull request stays open.
+      - name: Email the approval request
+        if: steps.editor.outputs.status == 'proposed'
+        working-directory: ${{ env.TOOL_DIR }}
+        env:
+          ACS_EMAIL_CONNECTION_STRING: ${{ secrets.ACS_EMAIL_CONNECTION_STRING }}
+          BLOG_MAIL_FROM: ${{ vars.BLOG_MAIL_FROM }}
+          BLOG_ALERT_TO: ${{ vars.BLOG_ALERT_TO }}
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
+          PR_URL: ${{ steps.pr.outputs.url }}
+          REVIEW_REQUESTED: ${{ steps.pr.outputs.review_requested }}
+        run: |
+          set -euo pipefail
+          field() { node -p 'require(process.argv[1])[process.argv[2]]' "$RUNNER_TEMP/result.json" "$1"; }
+          ISSUE=$(field issue)
+          TITLE=$(field title)
+          UNSUPPORTED=$(field unsupportedClaims)
+          node notify.js approval --pr "$PR_NUMBER" --pr-url "$PR_URL" --issue "$ISSUE" --title "$TITLE" --unsupported "$UNSUPPORTED" --review-requested "$REVIEW_REQUESTED"
 
       - name: Report a failure
         if: failure()
@@ -164,7 +206,8 @@ jobs:
           BLOG_MAIL_FROM: ${{ vars.BLOG_MAIL_FROM }}
           BLOG_NOTIFY_TO: ${{ secrets.BLOG_NOTIFY_TO || vars.BLOG_NOTIFY_TO }}
           BLOG_ALERT_TO: ${{ vars.BLOG_ALERT_TO }}
+          PR_URL: ${{ steps.pr.outputs.url }}
         run: |
           ERR=""
           if [ -f "$RUNNER_TEMP/result.json" ]; then ERR=$(node -p "require('$RUNNER_TEMP/result.json').error || ''" || true); fi
-          node notify.js failure --step "${{ job.status }} in job draft" --error "${ERR:-see the run log}" --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
+          node notify.js failure --step "${{ job.status }} in job draft" --error "${ERR:-see the run log}" --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" --pr-url "$PR_URL" || true
